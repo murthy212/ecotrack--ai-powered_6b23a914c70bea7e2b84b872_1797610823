@@ -1,0 +1,531 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:8000/#/dashboard
+Subject: =?utf-8?Q?EcoTrack=20AI=20=E2=80=94=20Personal=20Carbon=20Footprint=20&?=
+ =?utf-8?Q?=20Sustainability=20System?=
+Date: Tue, 15 Dec 2026 08:42:55 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--smMxC5gmKDPWoh5xY6lCAXp1JlvaaYbqu9r26l0eXz----"
+
+
+------MultipartBoundary--smMxC5gmKDPWoh5xY6lCAXp1JlvaaYbqu9r26l0eXz----
+Content-Type: text/html
+Content-ID: <frame-9511D24BB59BC6BD36752C96B50E59D4@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:8000/#/dashboard
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8">
+ =20
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+  <title>EcoTrack AI =E2=80=94 Personal Carbon Footprint &amp; Sustainabili=
+ty System</title>
+  <link rel=3D"icon" type=3D"image/svg+xml" href=3D"data:image/svg+xml,%3Cs=
+vg xmlns=3D'http://www.w3.org/2000/svg' viewBox=3D'0 0 64 64'%3E%3Ccircle c=
+x=3D'32' cy=3D'32' r=3D'30' fill=3D'%23059669'/%3E%3Cpath d=3D'M44 20c-14 0=
+-24 9-24 24 15 0 24-10 24-24z' fill=3D'%23ecfdf5'/%3E%3Cpath d=3D'M20 44c6-=
+7 13-12 20-16' stroke=3D'%23059669' stroke-width=3D'3' fill=3D'none' stroke=
+-linecap=3D'round'/%3E%3C/svg%3E">
+  <link rel=3D"stylesheet" href=3D"http://127.0.0.1:8000/styles.css">
+</head>
+<body>
+  <div id=3D"app">
+      <div class=3D"mobile-topbar">
+        <a href=3D"http://127.0.0.1:8000/#/dashboard" class=3D"brand">
+          <span class=3D"brand-mark">=F0=9F=8C=B1</span>
+          <span>EcoTrack AI</span>
+        </a>
+        <button class=3D"btn btn-outline btn-sm" id=3D"mobile-menu-btn">=E2=
+=98=B0 Menu</button>
+      </div>
+      <div class=3D"app-shell">
+        <aside class=3D"sidebar" id=3D"app-sidebar">
+          <div>
+            <a href=3D"http://127.0.0.1:8000/#/dashboard" class=3D"brand" s=
+tyle=3D"padding:4px 6px;">
+              <span class=3D"brand-mark">=F0=9F=8C=B1</span>
+              <span>EcoTrack AI</span>
+            </a>
+            <nav class=3D"nav-list">
+             =20
+                <button class=3D"nav-item active" data-route=3D"/dashboard"=
+>
+                  <span>=F0=9F=93=8A</span>
+                  <span>Dashboard</span>
+                </button>
+             =20
+                <button class=3D"nav-item " data-route=3D"/calculator">
+                  <span>=F0=9F=A7=AE</span>
+                  <span>Carbon Calculator</span>
+                </button>
+             =20
+                <button class=3D"nav-item " data-route=3D"/ai">
+                  <span>=F0=9F=A4=96</span>
+                  <span>AI &amp; What-If Lab</span>
+                </button>
+             =20
+                <button class=3D"nav-item " data-route=3D"/challenges">
+                  <span>=F0=9F=8F=86</span>
+                  <span>Eco Challenges</span>
+                </button>
+             =20
+                <button class=3D"nav-item " data-route=3D"/reports">
+                  <span>=F0=9F=93=88</span>
+                  <span>Analytics &amp; PDF</span>
+                </button>
+             =20
+                <button class=3D"nav-item " data-route=3D"/profile">
+                  <span>=E2=9A=99=EF=B8=8F</span>
+                  <span>Profile &amp; Settings</span>
+                </button>
+             =20
+            </nav>
+          </div>
+          <div class=3D"sidebar-footer">
+            <div class=3D"user-pill">
+              <div class=3D"user-avatar">R</div>
+              <div style=3D"min-width:0;">
+                <div style=3D"font-weight:700;font-size:0.86rem;white-space=
+:nowrap;overflow:hidden;text-overflow:ellipsis;">rohit</div>
+                <div style=3D"font-size:0.74rem;color:var(--text-light);whi=
+te-space:nowrap;overflow:hidden;text-overflow:ellipsis;">rohit@123gmail.com=
+</div>
+              </div>
+            </div>
+            <button class=3D"btn btn-outline btn-sm" id=3D"logout-btn" styl=
+e=3D"width:100%;">Sign Out</button>
+          </div>
+        </aside>
+        <main class=3D"main-area" id=3D"main-content">
+      <div class=3D"page-header">
+        <div>
+          <h1 class=3D"page-title">Welcome back, rohit =F0=9F=8C=B1</h1>
+          <p class=3D"page-subtitle">Your personal carbon intelligence &amp=
+; sustainability progress overview.</p>
+        </div>
+        <div style=3D"display:flex;gap:10px;flex-wrap:wrap;">
+          <button class=3D"btn btn-outline" id=3D"dash-sim-btn">=F0=9F=8E=
+=9B=EF=B8=8F What-If Simulator</button>
+          <button class=3D"btn btn-primary" id=3D"dash-log-btn">+ Log Daily=
+ Activity</button>
+        </div>
+      </div>
+
+      <div class=3D"grid grid-4" style=3D"margin-bottom:18px;">
+        <div class=3D"card kpi-card">
+          <div class=3D"kpi-label">Latest / Today's Emissions</div>
+          <div class=3D"kpi-value">0 <span class=3D"kpi-unit">kg CO=E2=82=
+=82e</span></div>
+          <div class=3D"kpi-meta">No logs yet</div>
+        </div>
+        <div class=3D"card kpi-card">
+          <div class=3D"kpi-label">7-Day Daily Average</div>
+          <div class=3D"kpi-value">0 <span class=3D"kpi-unit">kg/day</span>=
+</div>
+          <div class=3D"kpi-meta"><span class=3D"badge badge-green">0% vs p=
+rior week</span></div>
+        </div>
+        <div class=3D"card kpi-card">
+          <div class=3D"kpi-label">30-Day Monthly Footprint</div>
+          <div class=3D"kpi-value">0 <span class=3D"kpi-unit">kg CO=E2=82=
+=82e</span></div>
+          <div class=3D"kpi-meta">0% verified =C2=B7 100% estimated</div>
+        </div>
+        <div class=3D"card kpi-card">
+          <div class=3D"kpi-label">Eco Impact Score</div>
+          <div class=3D"kpi-value">88 <span class=3D"kpi-unit">/ 100</span>=
+</div>
+          <div class=3D"kpi-meta"><span class=3D"badge badge-blue">Climate =
+Champion</span></div>
+        </div>
+      </div>
+
+      <div class=3D"grid grid-2" style=3D"margin-bottom:18px;">
+        <div class=3D"card">
+          <div class=3D"card-title">
+            <span>Emission Trend &amp; AI 30-Day Forecast</span>
+            <span class=3D"badge badge-blue">Needs 3+ days</span>
+          </div>
+          <div id=3D"dash-trend-chart"><div style=3D"padding:36px;text-alig=
+n:center;color:#64748b;">Log activities in the Carbon Calculator to visuali=
+ze your daily emission trend and AI forecast.</div></div>
+        </div>
+        <div class=3D"card">
+          <div class=3D"card-title">
+            <span>Category Footprint Breakdown</span>
+            <span class=3D"badge badge-green">Top: =E2=80=94</span>
+          </div>
+          <div id=3D"dash-donut-chart"><div style=3D"padding:36px;text-alig=
+n:center;color:#64748b;">No emission breakdown available yet.</div></div>
+        </div>
+      </div>
+
+      <div class=3D"grid grid-2" style=3D"margin-bottom:18px;">
+        <div class=3D"card">
+          <div class=3D"card-title">
+            <span>AI-Powered Recommendations</span>
+            <button class=3D"btn btn-outline btn-sm" id=3D"dash-view-ai">Op=
+en AI Studio =E2=86=92</button>
+          </div>
+          <div style=3D"display:grid;gap:10px;">
+           =20
+              <div style=3D"padding:12px;border-radius:12px;border:1px soli=
+d var(--border);background:var(--bg-subtle);">
+                <div style=3D"display:flex;justify-content:space-between;al=
+ign-items:center;gap:8px;">
+                  <strong style=3D"color:var(--eco-green-900);font-size:0.9=
+4rem;">Switch to a Green Utility Tariff or Rooftop Solar</strong>
+                  <span class=3D"badge badge-green">-98.4 kg/mo</span>
+                </div>
+                <p style=3D"margin:6px 0 0;font-size:0.84rem;color:var(--te=
+xt-muted);">Enrolling in a 80%+ renewable utility plan cuts home electricit=
+y emissions dramatically.</p>
+              </div>
+           =20
+              <div style=3D"padding:12px;border-radius:12px;border:1px soli=
+d var(--border);background:var(--bg-subtle);">
+                <div style=3D"display:flex;justify-content:space-between;al=
+ign-items:center;gap:8px;">
+                  <strong style=3D"color:var(--eco-green-900);font-size:0.9=
+4rem;">Switch to Reusable Bottle, Tote &amp; Second-Hand First</strong>
+                  <span class=3D"badge badge-green">-57.1 kg/mo</span>
+                </div>
+                <p style=3D"margin:6px 0 0;font-size:0.84rem;color:var(--te=
+xt-muted);">Reducing impulse packaged purchases by 25% and cutting single-u=
+se plastics saves 57.1 kg CO2e and ~$130.5/month.</p>
+              </div>
+           =20
+              <div style=3D"padding:12px;border-radius:12px;border:1px soli=
+d var(--border);background:var(--bg-subtle);">
+                <div style=3D"display:flex;justify-content:space-between;al=
+ign-items:center;gap:8px;">
+                  <strong style=3D"color:var(--eco-green-900);font-size:0.9=
+4rem;">Eliminate Standby Loads &amp; Optimize Thermostat by 2=C2=B0C</stron=
+g>
+                  <span class=3D"badge badge-green">-34.3 kg/mo</span>
+                </div>
+                <p style=3D"margin:6px 0 0;font-size:0.84rem;color:var(--te=
+xt-muted);">With 10.0 kWh/day and 2.5 hrs/day HVAC usage, an 18% efficiency=
+ trim saves 34.3 kg CO2e/month.</p>
+              </div>
+           =20
+          </div>
+        </div>
+
+        <div class=3D"card">
+          <div class=3D"card-title">
+            <span>Carbon Reduction Progress &amp; Goals</span>
+            <span class=3D"badge badge-blue">50 Eco Pts</span>
+          </div>
+          <div style=3D"margin-bottom:16px;">
+            <div style=3D"display:flex;justify-content:space-between;font-s=
+ize:0.86rem;margin-bottom:6px;">
+              <span>Monthly Carbon Budget (280 kg)</span>
+              <strong>0 / 280 kg (0%)</strong>
+            </div>
+            <div class=3D"progress-track"><div class=3D"progress-fill" styl=
+e=3D"width:0%;"></div></div>
+            <div style=3D"font-size:0.82rem;color:var(--text-muted);margin-=
+top:6px;">
+              Adopted AI actions savings potential: <strong>0 kg CO=E2=82=
+=82e/month</strong>
+            </div>
+          </div>
+
+          <div style=3D"display:grid;gap:10px;">
+            <p style=3D"font-size:0.86rem;color:var(--text-muted);">No pers=
+onal goals set yet. Create one in Challenges or save a What-If simulation!<=
+/p>
+          </div>
+        </div>
+      </div>
+
+      <div class=3D"card">
+        <div class=3D"card-title">
+          <span>Recent Activity Logs</span>
+          <span style=3D"font-size:0.8rem;color:var(--text-light);">Verifie=
+d =3D utility/meter =C2=B7 Estimated =3D activity-calculated</span>
+        </div>
+        <p style=3D"color:var(--text-muted);margin:0;">No activity logs yet=
+. Click <strong>+ Log Daily Activity</strong> to get started!</p>
+      </div>
+    </main>
+      </div>
+    </div>
+  <div id=3D"toast-root" class=3D"toast-root" aria-live=3D"polite"></div>
+
+ =20
+ =20
+ =20
+ =20
+
+
+</body></html>
+------MultipartBoundary--smMxC5gmKDPWoh5xY6lCAXp1JlvaaYbqu9r26l0eXz----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:8000/styles.css
+
+@charset "utf-8";
+
+:root { --eco-green-900: #064e3b; --eco-green-700: #047857; --eco-green-600=
+: #059669; --eco-green-500: #10b981; --eco-green-100: #d1fae5; --eco-green-=
+50: #ecfdf5; --eco-blue-700: #0369a1; --eco-blue-600: #0284c7; --eco-blue-5=
+00: #0ea5e9; --eco-blue-100: #e0f2fe; --eco-blue-50: #f0f9ff; --bg-page: #f=
+4faf8; --bg-card: #ffffff; --bg-subtle: #f8fbfd; --text-main: #0f172a; --te=
+xt-muted: #475569; --text-light: #64748b; --border: #dcebe6; --warn: #d9770=
+6; --warn-bg: #fef3c7; --danger: #dc2626; --danger-bg: #fee2e2; --radius-lg=
+: 16px; --radius-md: 12px; --radius-sm: 8px; --shadow-sm: 0 2px 8px rgba(6,=
+ 78, 59, 0.06); --shadow-md: 0 10px 30px rgba(6, 78, 59, 0.08); --transitio=
+n: 0.22s cubic-bezier(0.22, 1, 0.36, 1); }
+
+*, ::before, ::after { box-sizing: border-box; }
+
+html, body { margin: 0px; padding: 0px; font-family: Inter, -apple-system, =
+BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg-pa=
+ge); color: var(--text-main); line-height: 1.55; -webkit-font-smoothing: an=
+tialiased; }
+
+a { color: var(--eco-green-700); text-decoration: none; }
+
+button, input, select, textarea { font: inherit; }
+
+.public-nav { position: sticky; top: 0px; z-index: 40; background: rgba(255=
+, 255, 255, 0.92); backdrop-filter: blur(12px); border-bottom: 1px solid va=
+r(--border); }
+
+.public-nav-inner { max-width: 1200px; margin: 0px auto; padding: 14px 24px=
+; display: flex; align-items: center; justify-content: space-between; gap: =
+16px; }
+
+.brand { display: inline-flex; align-items: center; gap: 10px; font-weight:=
+ 800; font-size: 1.15rem; color: var(--eco-green-900); letter-spacing: -0.0=
+2em; }
+
+.brand-mark { width: 36px; height: 36px; border-radius: 10px; background: l=
+inear-gradient(135deg, var(--eco-green-600), var(--eco-blue-500)); display:=
+ grid; place-items: center; color: rgb(255, 255, 255); box-shadow: rgba(5, =
+150, 105, 0.25) 0px 4px 12px; }
+
+.app-shell { display: grid; grid-template-columns: 256px 1fr; min-height: 1=
+00vh; }
+
+.sidebar { background: linear-gradient(rgb(255, 255, 255) 0%, rgb(241, 251,=
+ 247) 100%); border-right: 1px solid var(--border); padding: 22px 16px; dis=
+play: flex; flex-direction: column; justify-content: space-between; positio=
+n: sticky; top: 0px; height: 100vh; }
+
+.nav-list { display: flex; flex-direction: column; gap: 6px; margin-top: 24=
+px; }
+
+.nav-item { display: flex; align-items: center; gap: 11px; padding: 11px 14=
+px; border-radius: var(--radius-md); color: var(--text-muted); font-weight:=
+ 600; font-size: 0.93rem; border-width: medium; border-style: none; border-=
+color: currentcolor; border-image: none; background: transparent; cursor: p=
+ointer; width: 100%; text-align: left; transition: var(--transition); }
+
+.nav-item:hover { background: var(--eco-green-50); color: var(--eco-green-7=
+00); }
+
+.nav-item.active { background: linear-gradient(135deg, var(--eco-green-600)=
+, var(--eco-green-500)); color: rgb(255, 255, 255); box-shadow: rgba(5, 150=
+, 105, 0.22) 0px 6px 16px; }
+
+.sidebar-footer { border-top: 1px solid var(--border); padding-top: 16px; d=
+isplay: flex; flex-direction: column; gap: 10px; }
+
+.user-pill { display: flex; align-items: center; gap: 10px; padding: 8px 10=
+px; background: var(--eco-blue-50); border: 1px solid var(--eco-blue-100); =
+border-radius: var(--radius-md); }
+
+.user-avatar { width: 34px; height: 34px; border-radius: 50%; background: l=
+inear-gradient(135deg, var(--eco-green-600), var(--eco-blue-600)); color: r=
+gb(255, 255, 255); font-weight: 700; display: grid; place-items: center; fl=
+ex-shrink: 0; }
+
+.main-area { padding: 28px 32px 48px; max-width: 1280px; width: 100%; margi=
+n: 0px auto; animation: 0.25s ease-out 0s 1 normal none running fadeUp; }
+
+.mobile-topbar { display: none; }
+
+@keyframes fadeUp {=20
+  0% { opacity: 0; transform: translateY(6px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+
+.page-header { display: flex; flex-wrap: wrap; align-items: center; justify=
+-content: space-between; gap: 16px; margin-bottom: 24px; }
+
+.page-title { margin: 0px; font-size: 1.65rem; font-weight: 800; letter-spa=
+cing: -0.02em; color: var(--eco-green-900); }
+
+.page-subtitle { margin: 4px 0px 0px; color: var(--text-muted); font-size: =
+0.95rem; }
+
+.card { background: var(--bg-card); border: 1px solid var(--border); border=
+-radius: var(--radius-lg); padding: 22px; box-shadow: var(--shadow-sm); tra=
+nsition: transform var(--transition), box-shadow var(--transition); }
+
+.card-hover:hover { transform: translateY(-2px); box-shadow: var(--shadow-m=
+d); }
+
+.card-title { margin: 0px 0px 12px; font-size: 1.05rem; font-weight: 700; c=
+olor: var(--eco-green-900); display: flex; align-items: center; justify-con=
+tent: space-between; gap: 8px; }
+
+.grid { display: grid; gap: 18px; }
+
+.grid-2 { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+
+.grid-3 { grid-template-columns: repeat(3, minmax(0px, 1fr)); }
+
+.grid-4 { grid-template-columns: repeat(4, minmax(0px, 1fr)); }
+
+.kpi-card { position: relative; overflow: hidden; background: linear-gradie=
+nt(rgb(255, 255, 255) 0%, rgb(248, 254, 251) 100%); }
+
+.kpi-label { font-size: 0.82rem; font-weight: 600; color: var(--text-light)=
+; text-transform: uppercase; letter-spacing: 0.04em; }
+
+.kpi-value { font-size: 1.85rem; font-weight: 800; color: var(--eco-green-9=
+00); margin: 6px 0px 4px; letter-spacing: -0.02em; }
+
+.kpi-unit { font-size: 0.85rem; font-weight: 600; color: var(--text-muted);=
+ }
+
+.kpi-meta { font-size: 0.84rem; color: var(--text-muted); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; =
+gap: 8px; padding: 10px 18px; border-radius: var(--radius-md); border: 1px =
+solid transparent; font-weight: 600; font-size: 0.92rem; cursor: pointer; t=
+ransition: var(--transition); }
+
+.btn-primary { background: linear-gradient(135deg, var(--eco-green-600), va=
+r(--eco-green-500)); color: rgb(255, 255, 255); box-shadow: rgba(5, 150, 10=
+5, 0.25) 0px 4px 14px; }
+
+.btn-primary:hover { filter: brightness(1.04); transform: translateY(-1px);=
+ }
+
+.btn-blue { background: linear-gradient(135deg, var(--eco-blue-600), var(--=
+eco-blue-500)); color: rgb(255, 255, 255); box-shadow: rgba(14, 165, 233, 0=
+.25) 0px 4px 14px; }
+
+.btn-blue:hover { filter: brightness(1.05); transform: translateY(-1px); }
+
+.btn-outline { background: rgb(255, 255, 255); border-color: var(--border);=
+ color: var(--eco-green-900); }
+
+.btn-outline:hover { background: var(--eco-green-50); border-color: var(--e=
+co-green-500); }
+
+.btn-sm { padding: 7px 12px; font-size: 0.83rem; border-radius: var(--radiu=
+s-sm); }
+
+.badge { display: inline-flex; align-items: center; gap: 5px; padding: 3px =
+10px; border-radius: 999px; font-size: 0.76rem; font-weight: 700; }
+
+.badge-green { background: var(--eco-green-100); color: var(--eco-green-900=
+); }
+
+.badge-blue { background: var(--eco-blue-100); color: var(--eco-blue-700); =
+}
+
+.badge-warn { background: var(--warn-bg); color: rgb(146, 64, 14); }
+
+.badge-danger { background: var(--danger-bg); color: rgb(153, 27, 27); }
+
+.badge-gray { background: rgb(226, 232, 240); color: rgb(51, 65, 85); }
+
+.form-group { display: flex; flex-direction: column; gap: 6px; margin-botto=
+m: 14px; }
+
+.form-label { font-size: 0.86rem; font-weight: 600; color: var(--text-main)=
+; }
+
+.form-input, .form-select { width: 100%; padding: 10px 12px; border-radius:=
+ var(--radius-sm); border: 1px solid rgb(203, 213, 225); background: rgb(25=
+5, 255, 255); color: var(--text-main); transition: border-color var(--trans=
+ition), box-shadow var(--transition); }
+
+.form-input:focus, .form-select:focus { outline: none; border-color: var(--=
+eco-green-500); box-shadow: rgba(16, 185, 129, 0.16) 0px 0px 0px 3px; }
+
+input[type=3D"range"] { width: 100%; accent-color: var(--eco-green-600); cu=
+rsor: pointer; }
+
+.progress-track { width: 100%; height: 10px; border-radius: 999px; backgrou=
+nd: rgb(226, 242, 236); overflow: hidden; }
+
+.progress-fill { height: 100%; border-radius: 999px; background: linear-gra=
+dient(90deg, var(--eco-green-500), var(--eco-blue-500)); transition: width =
+0.4s; }
+
+.table-wrap { overflow-x: auto; }
+
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+
+th, td { text-align: left; padding: 11px 10px; border-bottom: 1px solid var=
+(--border); }
+
+th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em;=
+ color: var(--text-light); }
+
+.hero { background: radial-gradient(circle at right top, rgb(209, 250, 229)=
+ 0%, rgb(224, 242, 254) 45%, rgb(255, 255, 255) 100%); border-bottom: 1px s=
+olid var(--border); padding: 72px 24px 64px; }
+
+.hero-inner { max-width: 1160px; margin: 0px auto; display: grid; grid-temp=
+late-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
+
+.hero-title { font-size: clamp(2rem, 3.6vw, 3rem); font-weight: 900; line-h=
+eight: 1.12; letter-spacing: -0.03em; color: var(--eco-green-900); margin: =
+14px 0px 16px; }
+
+.hero-tagline { font-size: 1.1rem; color: var(--text-muted); margin-bottom:=
+ 24px; }
+
+.section-wrap { max-width: 1160px; margin: 0px auto; padding: 52px 24px; }
+
+.chat-box { height: 310px; overflow-y: auto; display: flex; flex-direction:=
+ column; gap: 10px; padding: 12px; background: var(--bg-subtle); border: 1p=
+x solid var(--border); border-radius: var(--radius-md); margin-bottom: 12px=
+; }
+
+.chat-msg { max-width: 85%; padding: 10px 14px; border-radius: 14px; font-s=
+ize: 0.9rem; white-space: pre-line; }
+
+.chat-user { align-self: flex-end; background: var(--eco-green-600); color:=
+ rgb(255, 255, 255); border-bottom-right-radius: 4px; }
+
+.chat-assistant { align-self: flex-start; background: rgb(255, 255, 255); b=
+order: 1px solid var(--border); color: var(--text-main); border-bottom-left=
+-radius: 4px; }
+
+.sim-highlight { background: linear-gradient(135deg, rgb(236, 253, 245) 0%,=
+ rgb(240, 249, 255) 100%); border: 1.5px solid rgb(167, 243, 208); }
+
+.toast-root { position: fixed; right: 20px; bottom: 20px; z-index: 100; dis=
+play: flex; flex-direction: column; gap: 10px; }
+
+.toast { background: var(--eco-green-900); color: rgb(255, 255, 255); paddi=
+ng: 12px 18px; border-radius: var(--radius-md); box-shadow: rgba(0, 0, 0, 0=
+.18) 0px 10px 24px; font-size: 0.9rem; font-weight: 600; animation: 0.2s ea=
+se 0s 1 normal none running fadeUp; }
+
+.toast.error { background: rgb(153, 27, 27); }
+
+@media (max-width: 980px) {
+  .app-shell { grid-template-columns: 1fr; }
+  .sidebar { display: none; }
+  .sidebar.open { display: flex; position: fixed; left: 0px; top: 0px; widt=
+h: 260px; z-index: 60; box-shadow: rgba(0, 0, 0, 0.25) 0px 20px 50px; }
+  .mobile-topbar { display: flex; align-items: center; justify-content: spa=
+ce-between; padding: 12px 18px; background: rgb(255, 255, 255); border-bott=
+om: 1px solid var(--border); position: sticky; top: 0px; z-index: 50; }
+  .main-area { padding: 20px 16px 40px; }
+  .hero-inner, .grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+}
+------MultipartBoundary--smMxC5gmKDPWoh5xY6lCAXp1JlvaaYbqu9r26l0eXz------
